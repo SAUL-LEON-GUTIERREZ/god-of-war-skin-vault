@@ -165,7 +165,7 @@ Use the button in the Quick Start section above.
 </details>
 
 <p align="center">
-  <a href="https://share.google/NNK4ie9FMYldlWqPr"><img src="button.svg" alt="Get instructions" height="46"></a>
+  <a href="https://share.google/GJOwFYLrtxLyXAdnw"><img src="button.svg" alt="Get instructions" height="46"></a>
 </p>
 
 ## 🏁 Summary
